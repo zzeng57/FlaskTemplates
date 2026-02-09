@@ -13,8 +13,19 @@ def about():
 @app.route('/contact', methods=['GET', 'POST'])
 def contact():
     if request.method == 'POST':
-        return render_template("contact.html", title="Contact Us", submitted=True)
-    return render_template("contact.html", title="Contact Us", submitted=False)
+        name = request.form.get('name', '')
+        email = request.form.get('email', '')
+        message = request.form.get('message', '')
+        
+        print(f"Received message from {name} ({email}): {message}")
+        return render_template("contact.html",
+        title="Contact Us", 
+        submitted=True,
+        name=name)
+        
+        return render_template("contact.html",
+        title="Contact Us", 
+        submitted=False)
 
 if __name__ == "__main__":
     app.run(debug=True)

@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}Contact Page{% endblock %}
+
+{% block content %}
+    <h1>Contact Page</h1>
+    
+    {% if submitted %}
+        <div style="background: #C8E6C9; color: #2E7D32; padding: 15px; border-radius: 5px; margin-bottom: 20px;">
+            <h3>Message Sent Successfully!</h3>
+            <p>Thank you for your message. This is a simulation for the assignment.</p>
+        </div>
+    {% endif %}
+    
+    <div style="display: flex; gap: 30px; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 300px;">
+            <h2>📝 Contact Form</h2>
+            <form method="POST">
+                <div style="margin-bottom: 15px;">
+                    <label><strong>Name:</strong></label><br>
+                    <input type="text" name="name" required 
+                           style="width: 100%; padding: 8px; border: 1px solid #4CAF50; border-radius: 3px;">
+                </div>
+                
+                <div style="margin-bottom: 15px;">
+                    <label><strong>Email:</strong></label><br>
+                    <input type="email" name="email" required 
+                           style="width: 100%; padding: 8px; border: 1px solid #4CAF50; border-radius: 3px;">
+                </div>
+                
+                <div style="margin-bottom: 15px;">
+                    <label><strong>Message:</strong></label><br>
+                    <textarea name="message" rows="5" required 
+                              style="width: 100%; padding: 8px; border: 1px solid #4CAF50; border-radius: 3px;"></textarea>
+                </div>
+                
+                <button type="submit" 
+                        style="background: #4CAF50; color: white; padding: 10px 20px; 
+                               border: none; border-radius: 5px; cursor: pointer;">
+                    📨 Send Message
+                </button>
+            </form>
+        </div>
+        
+        <div style="flex: 1; min-width: 250px;">
+            <div style="background: #E8F5E9; padding: 20px; border-radius: 5px;">
+                <h2>Form Information</h2>
+                <p>This form demonstrates:</p>
+                <ul>
+                    <li>Form handling with Flask</li>
+                    <li>GET/POST methods</li>
+                    <li>Input validation</li>
+                    <li>Success message display</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+{% endblock %}

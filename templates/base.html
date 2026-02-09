@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}My Website{% endblock %}</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        nav {
+            background: #4CAF50;  
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        h1 {
+            color: #2E7D32;  
+        }
+        h2 {
+            color: #388E3C;  
+        }
+        footer {
+            margin-top: 40px;
+            padding-top: 10px;
+            border-top: 2px solid #4CAF50;
+            color: #666;
+        }
+        ul {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        li {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+   
+    <nav>
+        <a href="/">Home</a> | 
+        <a href="/about">About</a> | 
+        <a href="/contact">Contact</a>
+    </nav>
+
+    {% block content %}
+    {% endblock %}
+    
+    <footer>
+        <p>IFT 401 Flask Exercise - Spring 2026</p>
+    </footer>
+</body>
+</html>

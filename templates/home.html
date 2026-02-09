@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}Home Page{% endblock %}
+
+{% block content %}
+    <h1>Home Page</h1>
+    <p>Welcome to my Flask website for IFT 401 assignment!</p>
+    
+    <div style="background: #E8F5E9; padding: 15px; border-radius: 5px; border-left: 5px solid #4CAF50;">
+        <h2>Assignment Requirements:</h2>
+        <ul>
+            <li>Flask templates with inheritance</li>
+            <li>Three separate pages (Home, About, Contact)</li>
+            <li>Navigation between pages</li>
+            <li>Dynamic content from Flask</li>
+            <li>Contact form with form handling</li>
+            <li>GitHub version control</li>
+        </ul>
+    </div>
+    
+    <h2>What this project demonstrates:</h2>
+    <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+        <div style="flex: 1; min-width: 200px; background: #F1F8E9; padding: 15px; border-radius: 5px;">
+            <h3>Flask</h3>
+            <p>Python web framework for building websites</p>
+        </div>
+        <div style="flex: 1; min-width: 200px; background: #F1F8E9; padding: 15px; border-radius: 5px;">
+            <h3>Templates</h3>
+            <p>HTML templates with Jinja2 syntax</p>
+        </div>
+        <div style="flex: 1; min-width: 200px; background: #F1F8E9; padding: 15px; border-radius: 5px;">
+            <h3>Inheritance</h3>
+            <p>Reusing base template for all pages</p>
+        </div>
+    </div>
+{% endblock %}
